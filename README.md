@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Ozodbek - Software Developer | Python | AI" width="100%" />
+</p>
 # Hi, I'm Ozodbek 👋
 
 ### Software Developer | Python & AI Enthusiast
